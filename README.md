@@ -16,11 +16,11 @@ I had a texture for an Ikea Blahaj for another mod I was working on and someone 
 
 ## In Game shots
 
-Our little plush friend. Not visible on character while being held.
+Our little plush friend. Not visible on character while being held. Uses a utility slot.
 
 ![Utility Plush](https://raw.githubusercontent.com/oldmanwhistler/OMWBlahajPlush/refs/heads/main/Docs/Images/blahaj_ingame1.png)
 
-The plush will use material huges so white based stuff looks best
+The plush will use material hues so white coloured materials looks best.
 
 ![Material Hues](https://raw.githubusercontent.com/oldmanwhistler/OMWBlahajPlush/refs/heads/main/Docs/Images/blahaj_ingame2.png)
 
@@ -47,7 +47,6 @@ If you're looking for more mods that add plushies then here are some suggestions
 - [GitHub](https://github.com/oldmanwhistler/OMWBlahajPlush)
 - [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3813060927)
 - [AI Disclosure](https://github.com/oldmanwhistler/OMWBlahajPlush/blob/main/Docs/AI.md)
-
 
 ## License
 
