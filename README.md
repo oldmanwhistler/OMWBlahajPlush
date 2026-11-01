@@ -34,12 +34,18 @@ Same for the 1x1 or 1x3 plush decoration buildings
 
 ## Recommendations
 
-If you're looking for more mods that add plushies then here are some suggestions.
+Here are some other mods that add the ikea blahaj plushie if you're looking for something different.
 
 - [3 sizes BLAHAJ Plushies](https://steamcommunity.com/sharedfiles/filedetails/?id=3551581392)
+- [Oracle's Miscellania](https://steamcommunity.com/sharedfiles/filedetails/?id=3279582979)
+
+If you're looking for more mods that add plushies then here are some suggestions.
+
 - [Thrumbo Plushie](https://steamcommunity.com/sharedfiles/filedetails/?id=2972704114)
 - [Erin's Decoration](https://steamcommunity.com/sharedfiles/filedetails/?id=2463358089)
+- [Ponpeco Kids' Clothes](https://steamcommunity.com/sharedfiles/filedetails/?id=3237739433) and [All Ages](https://steamcommunity.com/sharedfiles/filedetails/?id=3331523366)
 - [Akeron - Decorations](https://steamcommunity.com/sharedfiles/filedetails/?id=2755025925)
+- [Biomes! Fossils](https://steamcommunity.com/sharedfiles/filedetails/?id=3100958580)
 
 ## Links
 
