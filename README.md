@@ -56,8 +56,7 @@ If you're looking for more mods that add plushies then here are some suggestions
 ## Technical Details
 
 - XML only. No C# code.
-- Safe to add to save. Safe to remove from a save when there aren't any items spawned.
-
+- Safe to add to save. Safe to remove from a save when there aren't any items/things spawned.
 
 ## Language Support
 
