@@ -4,7 +4,10 @@ This is a free mod with an AI disclosure so you can easily avoid it if that is y
 
 ## How AI was used
 
-Used [Modmixer](https://modmixer.com/) (with GPT-/6 Luna) and VS Code for manual coding.
+- [Modmixer](https://modmixer.com/)
+  - scaffolding, reviewing, testing, machine translation, publishing for original 1.6 versio
+- [Atlas](https://github.com/lordfelixmotosr/atlas)
+  - publishing for 1.7+
 
 Visual assets generated using GPT-6 Luna and edited with [Paint.NET](https://paint.net/).
 
