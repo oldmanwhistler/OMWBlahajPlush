@@ -45,6 +45,7 @@ Here are some other mods that add the ikea blahaj plushie if you're looking for 
 
 If you're looking for more mods that add plushies then here are some suggestions.
 
+- [Comfort Bunnies](https://steamcommunity.com/sharedfiles/filedetails/?id=3836181293)
 - [Mechanoid Plushies](https://steamcommunity.com/sharedfiles/filedetails/?id=3851073971)
 - [Thrumbo Plushie](https://steamcommunity.com/sharedfiles/filedetails/?id=2972704114)
 - [Erin's Decoration](https://steamcommunity.com/sharedfiles/filedetails/?id=2463358089)

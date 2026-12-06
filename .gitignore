@@ -5,3 +5,5 @@ README.md.bbcode
 .modmixer/prefs.json
 .modmixer/schematic.json
 .modmixer/stubs.json
+.atlas/published-runtime.json
+
